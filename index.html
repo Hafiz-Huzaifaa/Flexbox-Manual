@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox Manual</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <div class="top">
+        <h3>Flexbox Manual</h3>
+        <hr>
+      </div>
+      <div class="bottom">
+        <ul>
+          <li><a href="">Introduction</a></li>
+          <li><a href="">Terminology</a></li>
+          <li><a href="">Flex Container</a></li>
+          <li><a href="">Flex Items</a></li>
+          <li><a href="">Examples</a></li>
+          <li><a href="">Flexbox vs Grid</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+      <h2>1. Introduction</h2>
+      <p>Flexbox (Flexible Box Layout) is a one-dimensional layout system in CSS that allows you to design layouts easily by aligning and distributing space among items in a container.</p>
+
+      <h2>2. Terminology</h2>
+      <p><strong>Flex Container:</strong> The parent element with <span>display: flex.</span></p>
+      <p><strong>Flex Items: </strong> The direct children of the flex container.</p>
+
+      <h2>3. Flex Container Properties</h2>
+      <h2>. Flex Direction Examples</h2>
+      <p>The <span>flex-direction</span> property defines the direction of flex items inside a container.</p>
+      <div class="example">
+        <p><span>flex-direction: row | row-reverse | column | column-reverse;</span></p>
+      </div>
+
+      <div class="row_col">
+        <h3>Row (default)</h3>
+        <div class="row">
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+        </div>
+
+        <h3>Row Reverse</h3>
+        <div class="row_reverse">
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+        </div>
+
+        <h3>Column</h3>
+        <div class="column">
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+        </div>
+
+        <h3>Column Reverse</h3>
+        <div class="column_reverse">
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+        </div>
+      </div>
+
+      <h2>. Justify Content Examples</h2>
+      <p>The <span>justify-content</span> property aligns items horizontally inside a flex container (main axis).</p>
+      <div class="example">
+        <p><span>justify-content: flex-start | flex-end | center | space-between | space-around | space-evenly;</span></p>
+      </div>
+
+      <div class="justify-content">
+        <h3>flex-start (default)</h3>
+        <div class="flex_start">
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+        </div>
+
+        <h3>flex-end</h3>
+        <div class="flex_end">
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+        </div>
+
+        <h3>center</h3>
+        <div class="center">
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+        </div>
+
+        <h3>space-between</h3>
+        <div class="space_between">
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+        </div>
+
+        <h3>space-around</h3>
+        <div class="space_around">
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+        </div>
+
+        <h3>space-evenly</h3>
+        <div class="space_evenly">
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+        </div>
+      </div>
+
+      <h2>. Align Items Examples</h2>
+      <p>The <span>align-items</span> property aligns items vertically inside a flex container (cross axis).</p>
+      <div class="example">
+        <p><span>align-items: stretch | flex-start | flex-end | center | baseline;</span></p>
+      </div>
+
+      <div class="align-items">
+        <h3>stretch (default)</h3>
+        <div class="stretch">
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+        </div>
+
+        <h3>flex-start</h3>
+        <div class="flex_start">
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+        </div>
+
+        <h3>flex-end</h3>
+        <div class="flex_end">
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+        </div>
+
+        <h3>center</h3>
+        <div class="center">
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+        </div>
+
+        <h3>baseline</h3>
+        <div class="baseline">
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+        </div>
+      </div>
+
+      <h2>4. Flex Item Properties</h2>
+      <ul>
+        <li><strong>order:</strong> Changes order of items.</li>
+        <li><strong>flex-grow:</strong> Defines how much an item grows.</li>
+        <li><strong>flex-shrink:</strong> Defines how much an item shrinks.</li>
+        <li><strong>flex-basis:</strong> Defines initial size of item.</li>
+        <li><strong>flex:</strong> Shorthand for grow, shrink, basis.</li>
+        <li><strong>align-self:</strong> Overrides alignment for one item.</li>
+      </ul>
+
+      <h2>5. Example Layouts</h2>
+      <h3>Navbar with Flexbox</h3>
+      <div class="navbar">
+        <div class="left">Logo</div>
+        <div class="righ">
+          <p>Home</p>
+          <p>About</p>
+          <p>Contact</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
